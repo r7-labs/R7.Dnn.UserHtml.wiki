@@ -15,8 +15,8 @@ If you want to preserve common tokens such as `[User:DisplayName]` until final r
 ```XML
 <?xml version="1.0" encoding="utf-8" ?>
 <Templates imagesBasePath="/DotNetNuke/Portals/0/images" templateName="default">
-    <Template title="List Item">
-        <Description>Template for list item (child template).</Description>
+    <Template title="Timed List Item">
+        <Description>Template for list item with current date (child template).</Description>
         <Html>
         <![CDATA[
             <li>[Final]DateTime:Now[/Final] - List Item</li>
@@ -28,8 +28,8 @@ If you want to preserve common tokens such as `[User:DisplayName]` until final r
 	<Html>
             <![CDATA[
                 <ul>
-                    [CKEditor:List Item]
-                    [CKEditor:List Item]
+                    [CKEditor:Timed List Item]
+                    [CKEditor:Timed List Item]
                 </ul>
             ]]>
          </Html>
