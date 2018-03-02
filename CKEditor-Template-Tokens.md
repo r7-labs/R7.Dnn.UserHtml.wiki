@@ -32,6 +32,7 @@ If you want to preserve common tokens such as `[User:DisplayName]` until final r
                     [CKEditor:List Item]
                 </ul>
             ]]>
-        </Template>
+         </Html>
+     </Template>
 </Templates>
 ```
