@@ -4,6 +4,8 @@
 
 The `[CKEditor:TemplateName]` tokens will be replaced with the content of the corresponding template from [CKEditor XML template file](https://github.com/w8tcha/dnnckeditor/wiki/Add-Custom-Template), which can be specified in module settings.
 
+The CKEditor template tokens can be placed in the content for empty and default HTML in the module settings.
+
 ## Nested templates
 
 Each referenced template could also contain `[CKEditor:TemplateName]` tokens, which will be replaced with referenced template content. Currently only two template levels are supported: root template and its direct children.
